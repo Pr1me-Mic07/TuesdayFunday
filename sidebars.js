@@ -1,53 +1,56 @@
 // @ts-check
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
+const paperId = 'zombie';
+const paperPath = `/paper/${paperId}`;
 
-const PAPER = '/paper/zombie';
+// Match each anchor to its heading in docs/whitepaper.md.
+/** @param {string} label @param {string} anchor */
+function section(label, anchor) {
+  return {type: /** @type {const} */ ('link'), label, href: `${paperPath}#${anchor}`};
+}
 
-/**
- * Manually built so the left rail doubles as the paper's own table of
- * contents (a "default template" left sidebar), instead of a doc-nav
- * sidebar on the left plus a separate on-page TOC on the right.
- *
- * Each link's #anchor must match the {#anchor} at the end of a heading
- * in whitepaper.md. If you rename a heading's anchor, change it here too.
- */
+/** @param {string} label @param {ReturnType<typeof section>[]} items */
+function group(label, items) {
+  return {type: /** @type {const} */ ('category'), label, collapsed: true, items};
+}
 
+/** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
 const sidebars = {
   tutorialSidebar: [
     {
       type: 'doc',
-      id: 'zombie',
-      label: 'Defending our Home',
+      id: paperId,
+      label: 'Isla Vista Tenant Protection',
       className: 'sidebar-paper-title',
     },
-    {
-      type: 'html',
-      value: '<div class="sidebar-contents-label">Contents</div>',
-      defaultStyle: true,
-    },
-    {type: 'link', label: '1. Kilgore Trout(1907-1981)', href: `${PAPER}#title`},
-    {
-      type: 'link',
-      label: '2. Two Quotes',
-      href: `${PAPER}#twoquotes`,
-    },
-    {type: 'link', label: '3. A Four-Step Plan', href: `${PAPER}#foursteps`},
-    {type: 'link', label: '4. Cost Analysis', href: `${PAPER}#costs`},
-    {type: 'link', label: '5. Survey', href: `${PAPER}#survey`},
-    {type: 'link', label: '6. Call to Action', href: `${PAPER}#calltoaction`},
-    {
-      type: 'link',
-      label: 'Appendix A',
-      href: `${PAPER}#appendix-a`,
-      className: 'sidebar-contents-minor',
-    },
-    {
-      type: 'link',
-      label: 'References',
-      href: `${PAPER}#references`,
-      className: 'sidebar-contents-minor',
-    },
+    section('The Problem', 'the-problem'),
+    section('About Our Study', 'about-our-study'),
+    section('Impact on Students', 'the-impact-of-housing-conditions-on-students'),
+    group('Survey Findings', [
+      section('Overview', 'our-survey-findings'),
+      section('Survey Participants', 'survey-participants'),
+      section('Common Housing Issues', 'housing-conditions-and-common-issues'),
+      section('Isla Vista and Surrounding Areas', 'difference-between-isla-vista-and-surrounding-areas'),
+      section('Satisfaction with Management', 'satisfaction-with-landlords-and-housing-management'),
+      section('Maintenance Resolution Times', 'maintenance-issue-resolution-time'),
+      section('Response Times', 'landlord-and-property-management-response-times'),
+      section('Tenant Rights Awareness', 'awareness-of-tenant-rights-and-resources'),
+    ]),
+    group('Case Studies', [
+      section('Overview', 'case-studies'),
+      section('Isla Vista Inspection Pilot', 'isla-vista-rental-housing-inspection-pilot-program'),
+      section('Tenant Protection Policy', 'tenant-protection-policy'),
+      section('Temple University Best Nest', 'temple-university-best-nest-program'),
+    ]),
+    group('Solutions', [
+      section('Overview', 'solutions'),
+      section('Lessons from the Isla Vista Pilot', 'learning-the-from-the-isla-vista-rental-housing-pilot-inspection-program'),
+      section('Lessons from Temple University', 'learning-from-temple-university'),
+      section('Regulatory Enforcement', 'strengthening-tenant-protections-through-regulatory-enforcement'),
+    ]),
+    section('Final Remarks', 'final-remarks'),
+    section('Work Division', 'work-division'),
+    section('References', 'references'),
   ],
 };
 
