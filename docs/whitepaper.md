@@ -2,7 +2,7 @@
 id: zombie
 title: "Isla Vista Tenant Protection"
 hide_title: true
-hide_table_of_contents: false
+hide_table_of_contents: true
 description: "A white paper on student housing conditions, tenant protections, and rental housing accountability in Isla Vista."
 ---
 
