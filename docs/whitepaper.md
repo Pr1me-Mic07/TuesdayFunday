@@ -8,7 +8,7 @@ description: "A white paper on student housing conditions, tenant protections, a
 
 # Isla Vista Tenant Protection
 
-**Brian Gonzalez, Joshua Lee, Michael Vassilev, and Yue Sun**
+** By: Brian Gonzalez, Joshua Lee, Michael Vassilev, and Yue Sun**
 
 [Original white paper and charts](https://docs.google.com/document/d/154a-pPZK7u9RxOpr1YuMUERAtRT97Mhryr_7ZzpbEYU/edit?usp=sharing)
 
