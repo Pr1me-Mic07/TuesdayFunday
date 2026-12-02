@@ -39,13 +39,13 @@ const sidebars = {
     group('Case Studies', [
       section('Overview', 'case-studies'),
       section('Isla Vista Inspection Pilot', 'isla-vista-rental-housing-inspection-pilot-program'),
+      section('Lessons from the Isla Vista Pilot', 'learning-the-from-the-isla-vista-rental-housing-pilot-inspection-program'),
       section('Tenant Protection Policy', 'tenant-protection-policy'),
       section('Temple University Best Nest', 'temple-university-best-nest-program'),
+      section('Lessons from Temple University', 'learning-from-temple-university'),
     ]),
     group('Solutions', [
       section('Overview', 'solutions'),
-      section('Lessons from the Isla Vista Pilot', 'learning-the-from-the-isla-vista-rental-housing-pilot-inspection-program'),
-      section('Lessons from Temple University', 'learning-from-temple-university'),
       section('Regulatory Enforcement', 'strengthening-tenant-protections-through-regulatory-enforcement'),
     ]),
     section('Final Remarks', 'final-remarks'),
