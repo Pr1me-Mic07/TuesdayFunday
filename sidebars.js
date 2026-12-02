@@ -1,6 +1,6 @@
 // @ts-check
 
-const paperId = 'zombie';
+const paperId = 'tenant';
 const paperPath = `/paper/${paperId}`;
 
 // Match each anchor to its heading in docs/whitepaper.md.
