@@ -67,7 +67,7 @@ As shown in Table 1, more than half of the respondents (52.6%) currently lived i
 Our survey asked students how frequently they experienced nine different housing problems. As shown in Figure 1, 31 out of 38 respondents (81.6%) reported experiencing at least one of these issues sometimes, often, or very often. Half of the respondents (19 out of 38) reported three or more different issues at these frequencies. This suggests that some students experience multiple housing problems rather than just one isolated issue.
 
 Pest infestation was the most commonly reported problem, with 18 students (47.4%) experiencing it at least sometimes. This was followed by structural damage (39.5%). Other concerns included electrical problems, heating or cooling issues, and water quality problems, each reported by 12 students (31.6%). Pest infestation was also one of the more frequently recurring problems, with 11 students reporting it often or very often. These findings suggest that pest control and building maintenance deserve particular attention.
-![Bar Chart showing how frequently reported different housing problems](./static/Figure_1-WP.png)
+![Bar Chart showing how frequently reported different housing problems](./Figure_1-WP.png)
 **Figure 1. Common housing issues**
 
 | Issue | Respondents reporting it at least sometimes |
