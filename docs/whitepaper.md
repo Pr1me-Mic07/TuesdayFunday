@@ -1,5 +1,5 @@
 ---
-id: zombie
+id: tenant
 title: "Isla Vista Tenant Protection"
 hide_title: true
 hide_table_of_contents: true
