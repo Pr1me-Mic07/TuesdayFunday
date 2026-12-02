@@ -18,6 +18,13 @@ It is not uncommon to hear about instances of unsafe and subpar housing conditio
 
 Efforts have already been made to try to address these reports of substandard conditions, including a year-long rental inspection program that concluded this year. However, the program faced challenges when numerous Isla Vista residents chose to deny inspectors access to their rental units. The high rate of inspection refusals raises many questions and concerns regarding whether current efforts are sufficient to identify poor living conditions and hold property managers and landlords accountable.
 
+![Damaged ceiling in Isla Vista](/img/roof.jpg)
+
+**Figure 1.** Damaged ceiling at a rental property
+on Del Playa Drive in Isla Vista.
+
+*Source: Daily Nexus (2025).*
+
 ## About our Study
 
 To better understand the housing issues faced by college students in Isla Vista and surrounding areas, our group designed a survey, which aims to collect information from students attending UCSB and SBCC, particularly those who are currently living in Isla Vista, Goleta, and Santa Barbara.
