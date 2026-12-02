@@ -66,8 +66,8 @@
   --ifm-color-primary-lighter: #92c1fc;
   --ifm-color-primary-lightest: #c5defd;
   --ifm-background-color: #1b1b1d;
-  --ifm-navbar-background-color: #1b1b1d;
-  --ifm-footer-background-color: #242526;
+  --ifm-navbar-background-color: #243B53;
+  --ifm-footer-background-color: #141C24;
   --ifm-font-color-base: var(--paper-ink);
 }
 
