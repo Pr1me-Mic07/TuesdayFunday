@@ -220,9 +220,7 @@ A way we can similarly model Temple’s success is to develop a collaboration be
 
 Another significant incorporation that would boost housing transparency would be incorporating student-verified reviews. To make these reviews more reliable, students could be required to verify that they have lived at the property, while keeping their information private to prevent retaliation.
 
-One way UCSB can build off Temple University’s approach is to incorporate a physical inspection alongside property documentation for property certification. Combining this effort with a future Isla Vista inspection program would provide a robust system, incentivizing landlords to upkeep their properties while helping promote housing transparency to help Isla Vista residents make informed decisions before signing a lease. 
-
-One potential challenge in implementing this website is that some landlords may be unwilling to participate, especially if their properties receive negative reviews. To address this concern, the certification system could initially operate as a voluntary program, encouraging landlords to participate by offering greater visibility to properties that meet certification requirements. In addition, clear certification standards and regular updates would be necessary to ensure that the information provided remains reliable. As more students and landlords begin using the website, it could become a useful resource for both renters and property owners.
+One way UCSB can build off Temple University’s approach is to incorporate a physical inspection alongside property documentation for property certification. Combining this effort with a future Isla Vista inspection program would provide a robust system, incentivizing landlords to upkeep their properties while helping promote housing transparency to help Isla Vista residents make informed decisions before signing a lease.  
 
 Together, these initiatives can largely promote awareness and transparency; however, they will not guarantee that existing housing issues will be dealt with. Consequently, it is essential to also consider regulatory measures that directly hold landlords accountable. 
 
