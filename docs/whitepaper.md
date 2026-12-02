@@ -198,16 +198,6 @@ Another issue that tenant’s face is retaliation from their landlord, as landlo
 
 The challenges identified within the Isla Vista Rental Housing Pilot Inspection Program highlights a greater problem of a disconnect amongst tenants and their knowledge of housing regulations, and translate to the effectiveness of protection policies in practice. Therefore in addition to implementing legislations, Isla Vista can work closer with UCSB and local student organizations to create accessible tenant education resources that explains habitability standards, inspection procedure, retaliation protection, and more that can address misinformation about tenants rights. By improving tenants’ understanding of their rights of these existing policies and addressing the barriers that limited participation in the pilot program, Santa Barbara County could strengthen housing rights and ensure that legal protections are more effectively translated into safer and more accountable rental housing throughout Isla Vista.
 
-### Temple University, Best Nest Program
-
-At Temple University, efforts have been made directly by the university to help students make informed decisions regarding off-campus housing. In 2022 Temple University established the Best Nest Program, a landlord certification program that would help promote transparency and a way to easily help identify up to standard properties. This program requires landlords who are seeking certification to upload necessary documentation and information regarding their property, and that information is evaluated to determine whether it meets the criteria to be a “Best Nest” [19](#ref-19).
-
-Properties that meet the criteria can be found on Temple University’s off-campus housing website. Beyond the “Best Nest” label, the website provides more certifications levels, Cherry and Diamond [19](#ref-19). The Cherry certifications highlight that a property has adequate security standards, including sufficient light and security cameras. The Diamond certification demonstrates that beyond having up to standard security measures, the property also meets waste management, noise complaint, and building compliance requirements. The school’s off campus housing program website also provides students with options to leave and read landlord reviews.
-
-This program since its establishment has achieved great success, according to Temple University in 2025, there were nearly 6,000 certified beds [20](#ref-20). Although this data demonstrates the reach of the program, the certification system relies heavily on landlord documentation rather than physical inspection, providing a barrier to true certification verification.
-
-## Solutions
-
 ### Learning the From the Isla Vista Rental Housing Pilot Inspection Program
 
 The challenges identified within the Isla Vista Rental Housing Pilot Inspection Program highlights a greater problem of a disconnect amongst tenants and their knowledge of housing regulations, and translate to the effectiveness of protection policies in practice. Therefore in addition to implementing legislations, Isla Vista can work closer with UCSB and local student organizations to create accessible tenant education resources that explains habitability standards, inspection procedure, retaliation protection, and more that can address misinformation about tenants rights. By improving tenants’ understanding of their rights of these existing policies and addressing the barriers that limited participation in the pilot program, Santa Barbara County could strengthen housing rights and ensure that legal protections are more effectively translated into safer and more accountable rental housing throughout Isla Vista.
@@ -215,6 +205,14 @@ The challenges identified within the Isla Vista Rental Housing Pilot Inspection 
 Beyond legal protection and policy awareness, the Isla Vista Rental Housing Pilot Program could have benefitted from outreach to raise awareness of the program itself, in particular its purpose and significance within the Isla Vista community. A portion of the program’s budget could have been allocated towards distributing flyers and advertisements explaining key details about the program, inspection refusal, the inspection process, etc.
 
 By providing tenant protection education and awareness of the program, students could have gained a better understanding and made more informed decisions regarding inspection. However, this is a reflection of how the program should have been implemented. There is no current information about a return of the program. Therefore, it is essential moving forward to provide the necessary education regarding tenants rights policies and how to report landlord disputes or unsafe housing conditions to the student body of UCSB. By improving access to housing education in Isla Vista, tenants can make better-informed decisions and have the confidence to exercise their rights without fear or uncertainty.
+
+### Temple University, Best Nest Program
+
+At Temple University, efforts have been made directly by the university to help students make informed decisions regarding off-campus housing. In 2022 Temple University established the Best Nest Program, a landlord certification program that would help promote transparency and a way to easily help identify up to standard properties. This program requires landlords who are seeking certification to upload necessary documentation and information regarding their property, and that information is evaluated to determine whether it meets the criteria to be a “Best Nest” [19](#ref-19).
+
+Properties that meet the criteria can be found on Temple University’s off-campus housing website. Beyond the “Best Nest” label, the website provides more certifications levels, Cherry and Diamond [19](#ref-19). The Cherry certifications highlight that a property has adequate security standards, including sufficient light and security cameras. The Diamond certification demonstrates that beyond having up to standard security measures, the property also meets waste management, noise complaint, and building compliance requirements. The school’s off campus housing program website also provides students with options to leave and read landlord reviews.
+
+This program since its establishment has achieved great success, according to Temple University in 2025, there were nearly 6,000 certified beds [20](#ref-20). Although this data demonstrates the reach of the program, the certification system relies heavily on landlord documentation rather than physical inspection, providing a barrier to true certification verification.
 
 ### Learning From Temple University
 
@@ -227,6 +225,8 @@ From our analysis of Temple University’s approach to improving their student h
 One potential challenge in implementing this website is that some landlords may be unwilling to participate, especially if their properties receive negative reviews. To address this concern, the certification system could initially operate as a voluntary program, encouraging landlords to participate by offering greater visibility to properties that meet certification requirements. In addition, clear certification standards and regular updates would be necessary to ensure that the information provided remains reliable. As more students and landlords begin using the website, it could become a useful resource for both renters and property owners.
 
 Together, these initiatives can largely promote awareness and transparency; however, they will not guarantee that existing housing issues will be dealt with. Consequently, it is essential to also consider regulatory measures that directly hold landlords accountable.
+
+## Solutions
 
 ### Strengthening Tenant Protections Through Regulatory Enforcement
 
