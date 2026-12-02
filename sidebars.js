@@ -49,7 +49,6 @@ const sidebars = {
       section('Regulatory Enforcement', 'strengthening-tenant-protections-through-regulatory-enforcement'),
     ]),
     section('Final Remarks', 'final-remarks'),
-    section('Work Division', 'work-division'),
     section('References', 'references'),
   ],
 };
