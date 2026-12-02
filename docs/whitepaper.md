@@ -122,7 +122,7 @@ In addition to examining the frequency and types of housing problems by students
 | Neutral | 8 of 9 (88.9%) |
 | Dissatisfied or very dissatisfied | 6 of 6 (100%) |
 
-See the [original chart](https://docs.google.com/document/d/154a-pPZK7u9RxOpr1YuMUERAtRT97Mhryr_7ZzpbEYU/edit?usp=sharing) for the full figure.
+![Figure 3](figure3.png)
 
 Students who reported more types of housing issues tended to have lower satisfaction levels. All six dissatisfied respondents (100%) reported experiencing at least three different housing issues sometime or more frequently. Similarly, 8 out of 9 neutral respondents (88.9%) experienced 3 or more issues. In comparison, only 5 of the 23 satisfied respondents (21.7%) reported the same number of problems.  Another notable finding was that all 6 dissatisfied respondents also lived in Isla Vista, which is consistent with earlier obeservations that several housing issues were more frequently reported among Isla Vista students.  Together, these findings highlight the importance of examining not only the conditions students experience but also their interactions with the individuals responsible for maintaining their rental properties.
 
