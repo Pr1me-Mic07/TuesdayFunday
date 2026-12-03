@@ -62,16 +62,18 @@ These concerns are reflected in our survey of 38 UCSB students. Among the respon
 
 Several housing problems were particularly common among respondents living in Isla Vista. As shown in Figure 2, **55.0%** of Isla Vista respondents experienced mold or mildew at least sometimes, compared to only **11.1%** of respondents living in surrounding areas. Similar differences were observed in structural damage and electrical problems. These findings highlight the importance of addressing housing quality and maintenance concerns in Isla Vista.
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="../static/img/Figure_1-WP.png" alt="Figure 1. Frequency of Reported Housing Issues" width="100%" />
-    </td>
-    <td width="50%">
-      <img src="../static/img/Figure_2-WP.png" alt="Figure 2. Selected Housing Issues by Location" width="100%" />
-    </td>
-  </tr>
-</table>
+<div style={{display: 'flex', gap: '16px', alignItems: 'center', margin: '20px 0'}}>
+  <img
+    src={require('@site/static/img/Figure_1-WP.png').default}
+    alt="Figure 1. Frequency of Reported Housing Issues"
+    style={{width: '48%'}}
+  />
+  <img
+    src={require('@site/static/img/Figure_2-WP.png').default}
+    alt="Figure 2. Selected Housing Issues by Location"
+    style={{width: '48%'}}
+  />
+</div>
 
 ### Maintenance and Landlord Accountability
 
