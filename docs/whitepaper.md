@@ -181,7 +181,6 @@ In a study of **1,416 university students**, Kornbluh et al. found that “Stude
   </div>
 </div>
 
-Together, these findings highlight the importance of safe, stable, and well-maintained housing for college students.
 
 
 
