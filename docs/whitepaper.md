@@ -225,8 +225,6 @@ Pest infestation was the most commonly reported problem, with 18 students (47.4%
 | Heating or cooling issues | 31.6% |
 | Water quality problems | 31.6% |
 
-See the [original chart](https://docs.google.com/document/d/154a-pPZK7u9RxOpr1YuMUERAtRT97Mhryr_7ZzpbEYU/edit?usp=sharing) for the full figure.
-
 Although our survey did not measure the severity of these issues, some of the reported problems, especially mold and structural damage, may have implications for students’ health and safety. As discussed earlier in this white paper, existing research has identified potential health concerns associated with poor housing conditions. Our survey findings provide additional evidence that these types of housing problems are present among the students we surveyed, highlighting the importance of maintaining safe and suitable living environments.
 
 ### Difference Between Isla Vista and Surrounding Areas
@@ -284,14 +282,6 @@ The differences are relevant to the broader discussion of property maintenance b
 </div>
 
 **Figure 4. Maintenance issue resolution time**
-
-| Time | Respondents |
-| --- | --- |
-| Within a day | 1 (4.0%) |
-| Two to three days | 10 (40.0%) |
-| Four to seven days | 10 (40.0%) |
-| One to two weeks | 2 (8.0%) |
-| More than two weeks | 2 (8.0%) |
 
 ### Landlord and Property Management Response Times
 
