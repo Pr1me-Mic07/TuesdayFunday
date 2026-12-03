@@ -8,9 +8,9 @@ import Admonition from '@theme/Admonition';
 const PAPER_URL = '/paper/tenant';
  
 const takeaways = [
-  'line1.',
-  'line2.',
-  'line3.',
+  'Substandard housing conditions remain a concern in Isla Vista.',
+  'Misinformation, fear of landlord retaliation, and limited awareness of the Isla Vista Rental Housing Inspection Pilot Program hindered participation.',
+  'Tenant education, housing transparency, and consistent inspections can improve rental housing conditions.',
 ];
  
 export default function Home() {
