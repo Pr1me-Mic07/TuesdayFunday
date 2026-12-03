@@ -3,7 +3,7 @@
 const config = {
   title: '107T Research Series',
   tagline: 'Papers on issues of interest to Isla Vista residents',
-  favicon: 'img/zombie.svg',
+  favicon: 'img/series-logo.png',
 
   future: {},
 
@@ -49,8 +49,10 @@ const config = {
       navbar: {
         title: '107T White Paper Series',
         logo: {
-          alt: 'Series mark',
-          src: 'img/palm.svg',
+          alt: 'White Paper Series Logo',
+          src: 'img/series-logo.png',
+          width: 32,
+          height: 32,
         },
         items: [
           {
