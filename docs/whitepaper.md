@@ -239,14 +239,13 @@ However, not all housing problems showed the same pattern. Pest infestation was 
 
 **Figure 2. Housing issues by location**
 
-| Issue | Isla Vista | Surrounding areas |
-| --- | --- | --- |
-| Mold or mildew | 55.0% | 11.1% |
-| Electrical problems | 50.0% | 11.1% |
-| Structural damage | 55.0% | 22.2% |
-| Pest infestation | 50.0% | 44.4% |
-
-See the [original chart](https://docs.google.com/document/d/154a-pPZK7u9RxOpr1YuMUERAtRT97Mhryr_7ZzpbEYU/edit?usp=sharing) for the full figure.
+<div style={{display: 'flex', justifyContent: 'center'}}>
+  <img
+    src={require('@site/static/img/Figure_2-WP.png').default}
+    alt="Figure 2"
+    style={{width: '70%'}}
+  />
+</div>
 
 These findings suggest that some housing maintenance concerns may be more concentrated among the Isla Vista students in our sample. However, because the sample sizes are small and respondents lived in different types of housing, these results cannot establish that housing conditions are generally worse in Isla Vista. Nevertheless, the differences highlight why housing maintenance and inspection programs are particularly relevant to our discussion of Isla Vista student housing.
 
@@ -255,12 +254,6 @@ These findings suggest that some housing maintenance concerns may be more concen
 In addition to examining the frequency and types of housing problems by students, our survey also examined overall satisfaction with their landlords and housing management experienced by students. We particularly examined student population rather than every Isla Vista resident as a whole, as we wanted to highlight how landlord’s interact with individuals that never had prior renting experiences or knowledge. This smaller subset allows us to distinguish how landlords treat people that are not as experienced or unaware of tenants rights or renting. Among the 38 respondents, 23 students (60.5%) reported being satisfied or very satisfied, nine (23.7%) expressed as neutral, and six students (15.8%) reported as dissatisfied or very dissatisfied. Although most students expressed positively, a closer examination of the data revealed in figure 3 shows that satisfaction levels varied depending on the different numbers of housing problems students experienced.
 
 **Figure 3. Housing issues by satisfaction level**
-
-| Satisfaction level | Respondents reporting three or more issues |
-| --- | --- |
-| Satisfied or very satisfied | 5 of 23 (21.7%) |
-| Neutral | 8 of 9 (88.9%) |
-| Dissatisfied or very dissatisfied | 6 of 6 (100%) |
 
 <div style={{display: 'flex', justifyContent: 'center'}}>
   <img
@@ -282,7 +275,13 @@ However, the remaining four respondents (16%) reported longer resolution times w
 
 The differences are relevant to the broader discussion of property maintenance because they demonstrate that students' experiences with the repair process are not uniform. Examining these differences provides additional context for understanding how housing concerns are addressed after they are reported.
 
-<img src="/img/Figure_4-WP.png" alt="Figure 4" width="70%" />
+<div style={{display: 'flex', justifyContent: 'center'}}>
+  <img
+    src={require('@site/static/img/Figure_4-WP.png').default}
+    alt="Figure 4"
+    style={{width: '70%'}}
+  />
+</div>
 
 **Figure 4. Maintenance issue resolution time**
 
@@ -298,17 +297,15 @@ The differences are relevant to the broader discussion of property maintenance b
 
 In addition to resolution times, our survey examined how quickly students typically received responses from landlords or property managers regarding inquiries or maintenance requests. As shown in Figure 5, 14 out of 25 respondents (56.0%) reported receiving a response within two to three days, while 5 students (20.0%) reported hearing back within a day. Combined, approximately 76% of respondents indicated receiving responses within three days. However, 4 students (16.0%) reported waiting four to seven days, one student (4.0%) reported waiting one to two weeks, and one student (4.0%) reported waiting more than two weeks. These results suggest that relatively prompt communication was common among surveyed students, although a smaller group experienced longer waiting periods.
 
-<img src="/img/Figure_5-WP.png" alt="Figure 5" width="70%" />
+<div style={{display: 'flex', justifyContent: 'center'}}>
+  <img
+    src={require('@site/static/img/Figure_5-WP.png').default}
+    alt="Figure 5"
+    style={{width: '70%'}}
+  />
+</div>
 
 **Figure 5. Landlord and property management response time**
-
-| Time | Respondents |
-| --- | --- |
-| Within a day | 5 (20.0%) |
-| Two to three days | 14 (56.0%) |
-| Four to seven days | 4 (16.0%) |
-| One to two weeks | 1 (4.0%) |
-| More than two weeks | 1 (4.0%) |
 
 ### Connecting both additional findings
 
