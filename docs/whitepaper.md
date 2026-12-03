@@ -262,7 +262,7 @@ In addition to examining the frequency and types of housing problems by students
 | Neutral | 8 of 9 (88.9%) |
 | Dissatisfied or very dissatisfied | 6 of 6 (100%) |
 
-
+![Figure 3](../static/img/Figure_3-WP.png)
 
 Students who reported more types of housing issues tended to have lower satisfaction levels. All six dissatisfied respondents (100%) reported experiencing at least three different housing issues sometime or more frequently. Similarly, 8 out of 9 neutral respondents (88.9%) experienced 3 or more issues. In comparison, only 5 of the 23 satisfied respondents (21.7%) reported the same number of problems.  Another notable finding was that all 6 dissatisfied respondents also lived in Isla Vista, which is consistent with earlier obeservations that several housing issues were more frequently reported among Isla Vista students.  Together, these findings highlight the importance of examining not only the conditions students experience but also their interactions with the individuals responsible for maintaining their rental properties.
 
@@ -276,7 +276,7 @@ However, the remaining four respondents (16%) reported longer resolution times w
 
 The differences are relevant to the broader discussion of property maintenance because they demonstrate that students' experiences with the repair process are not uniform. Examining these differences provides additional context for understanding how housing concerns are addressed after they are reported.
 
-
+![Figure 4](../static/img/Figure_4-WP.png)
 
 **Figure 4. Maintenance issue resolution time**
 
@@ -291,6 +291,8 @@ The differences are relevant to the broader discussion of property maintenance b
 ### Landlord and Property Management Response Times
 
 In addition to resolution times, our survey examined how quickly students typically received responses from landlords or property managers regarding inquiries or maintenance requests. As shown in Figure 5, 14 out of 25 respondents (56.0%) reported receiving a response within two to three days, while 5 students (20.0%) reported hearing back within a day. Combined, approximately 76% of respondents indicated receiving responses within three days. However, 4 students (16.0%) reported waiting four to seven days, one student (4.0%) reported waiting one to two weeks, and one student (4.0%) reported waiting more than two weeks. These results suggest that relatively prompt communication was common among surveyed students, although a smaller group experienced longer waiting periods.
+
+![Figure 5](../static/img/Figure_5-WP.png)
 
 **Figure 5. Landlord and property management response time**
 
