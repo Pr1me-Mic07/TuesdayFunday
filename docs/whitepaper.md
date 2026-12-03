@@ -97,7 +97,9 @@ According to the World Health Organization, indoor dampness and mold are associa
 
 Indoor dampness, mold, and visible water damage are associated with increased respiratory health risks [1, 2].
 
-*World Health Organization · California Department of Public Health*
+<p style={{fontSize: '0.8em', color: '#777777', marginTop: '-12px', marginBottom: '24px'}}>
+  <strong>Sources:</strong> World Health Organization · California Department of Public Health
+</p>
 
 ### <img src={require('@site/static/img/icon-mental.png').default} width="30" alt="" /> Mental Health
 
@@ -118,20 +120,66 @@ Research has identified associations between housing conditions, sleep quality, 
 
 Gatto et al. also found “positive associations between residential dampness/mold exposure and poor mental health,” including “depression, stress, and anxiety” [4].
 
-*These associations do not establish causation.*
+<p style={{fontSize: '0.8em', color: 'var(--ifm-color-emphasis-700)', marginTop: '-8px', marginBottom: '24px'}}>
+  <strong>Note:</strong> These associations do not establish causation.
+</p>
 
 ### <img src={require('@site/static/img/icon-academic.png').default} width="30" alt="" /> Academic Performance
 
 In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5].
 
-<div align="center">
-  <img src={require('@site/static/img/Figure_GPA-WP.png').default} alt="Average GPA by Housing Stability" width="500" />
-  <p>
-    <sub>Source: Kornbluh et al. [5].</sub>
-  </p>
+<div style={{maxWidth: '650px', margin: '24px auto', padding: '24px', border: '1px solid var(--ifm-color-emphasis-200)', borderRadius: '8px'}}>
+
+  <div style={{fontSize: '18px', fontWeight: '600', marginBottom: '24px'}}>
+    Average GPA by Housing Stability
+  </div>
+
+  <div style={{marginBottom: '20px'}}>
+    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px'}}>
+      <span style={{fontSize: '15px'}}>Stable housing</span>
+      <strong style={{fontSize: '22px', color: '#548DA3'}}>3.0</strong>
+    </div>
+    <div style={{backgroundColor: 'var(--ifm-color-emphasis-100)', borderRadius: '4px'}}>
+      <div style={{width: '75%', height: '22px', backgroundColor: '#548DA3', borderRadius: '4px'}} />
+    </div>
+  </div>
+
+  <div style={{marginBottom: '8px'}}>
+    <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', marginBottom: '6px'}}>
+      <span style={{fontSize: '15px'}}>3+ instances of housing insecurity</span>
+      <strong style={{fontSize: '22px', color: '#548DA3'}}>2.7</strong>
+    </div>
+    <div style={{backgroundColor: 'var(--ifm-color-emphasis-100)', borderRadius: '4px'}}>
+      <div style={{width: '67.5%', height: '22px', backgroundColor: '#548DA3', borderRadius: '4px'}} />
+    </div>
+  </div>
+
+  <div style={{display: 'flex', justifyContent: 'space-between', fontSize: '12px', color: 'var(--ifm-color-emphasis-700)'}}>
+    <span>0</span>
+    <span>1</span>
+    <span>2</span>
+    <span>3</span>
+    <span>4</span>
+  </div>
+
+  <div style={{borderTop: '1px solid var(--ifm-color-emphasis-200)', paddingTop: '12px', marginTop: '20px', fontSize: '12px', color: 'var(--ifm-color-emphasis-700)'}}>
+    Source: Kornbluh et al. [5]. GPA on a 4.0 scale.
+  </div>
+
 </div>
 
-*This study examined housing insecurity rather than specific maintenance issues.*
+<p style={{fontSize: '0.8em', color: 'var(--ifm-color-emphasis-700)', marginTop: '-8px', marginBottom: '28px'}}>
+  <strong>Note:</strong> This study examined housing insecurity rather than specific maintenance issues.
+</p>
+
+<div style={{borderLeft: '4px solid #548DA3', padding: '8px 20px', marginTop: '32px', marginBottom: '32px'}}>
+  <div style={{fontSize: '12px', fontWeight: '700', letterSpacing: '1.5px', color: '#548DA3', marginBottom: '8px'}}>
+    KEY TAKEAWAY
+  </div>
+  <div style={{fontSize: '1em', lineHeight: '1.7'}}>
+    Together, these findings highlight the importance of safe, stable, and well-maintained housing for college students.
+  </div>
+</div>
 
 Together, these findings highlight the importance of safe, stable, and well-maintained housing for college students.
 
