@@ -44,7 +44,7 @@ description: "A white paper on student housing conditions, tenant protections, a
 It is not uncommon to hear about instances of unsafe and substandard housing conditions in Isla Vista. Numerous cases of mold, unsafe property structures, electrical issues, and other housing concerns have been identified and reported across the community. Beyond poor housing quality, a large issue highlighted by residents of the community is the rapid increase in rental prices in recent years.
 
 <div align="center">
-  <img src="../static/img/roof.jpg" alt="Damaged ceiling in Isla Vista" width="280" />
+<img src={require('@site/static/img/roof.jpg').default} alt="Damaged ceiling in Isla Vista" width="280" />
   <p>
     <em>Damaged ceiling at a rental property on Del Playa Drive in Isla Vista.</em>
     <br />
@@ -91,7 +91,7 @@ Although existing policies provide protections for tenants, students who are una
 
 For college students, housing is more than a place to live. Poor housing conditions may affect their health, well-being, and academic success.
 
-### <img src="../static/img/icon-physical.png" width="30" alt="" /> Physical Health
+### <img src={require('@site/static/img/icon-physical.png').default} width="30" alt="" /> Physical Health
 
 According to the World Health Organization, indoor dampness and mold are associated with an increased prevalence of “respiratory symptoms, allergies and asthma as well as perturbation of the immunological system” [1].
 
@@ -99,7 +99,7 @@ Indoor dampness, mold, and visible water damage are associated with increased re
 
 *World Health Organization · California Department of Public Health*
 
-### <img src="../static/img/icon-mental.png" width="30" alt="" /> Mental Health
+### <img src={require('@site/static/img/icon-mental.png').default} width="30" alt="" /> Mental Health
 
 <div style={{display: 'flex', gap: '16px', margin: '16px 0'}}>
   <div style={{flex: 1, backgroundColor: '#F2F6F8', borderRadius: '8px', padding: '20px', textAlign: 'center'}}>
@@ -120,12 +120,12 @@ Gatto et al. also found “positive associations between residential dampness/mo
 
 *These associations do not establish causation.*
 
-### <img src="../static/img/icon-academic.png" width="30" alt="" /> Academic Performance
+### <img src={require('@site/static/img/icon-academic.png').default} width="30" alt="" /> Academic Performance
 
 In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5].
 
 <div align="center">
-  <img src="../static/img/Figure_GPA-WP.png" alt="Average GPA by Housing Stability" width="500" />
+  <img src={require('@site/static/img/Figure_GPA-WP.png').default} alt="Average GPA by Housing Stability" width="500" />
   <p>
     <sub>Source: Kornbluh et al. [5].</sub>
   </p>
