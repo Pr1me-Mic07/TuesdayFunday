@@ -6,44 +6,135 @@ hide_table_of_contents: true
 description: "A white paper on student housing conditions, tenant protections, and rental housing accountability in Isla Vista."
 ---
 
-# Isla Vista Tenant Protection
+<div style={{textAlign: 'center', padding: '40px 16px 32px'}}>
 
-By: Brian Gonzalez, Joshua Lee, Michael Vassilev, and Yue Sun
+  <div style={{color: '#548DA3', fontSize: '13px', fontWeight: '600', letterSpacing: '2px'}}>
+    RESEARCH WHITE PAPER · FALL 2026
+  </div>
 
-[Original white paper and charts](https://docs.google.com/document/d/154a-pPZK7u9RxOpr1YuMUERAtRT97Mhryr_7ZzpbEYU/edit?usp=sharing)
+  <h1 style={{fontSize: '42px', marginTop: '16px', marginBottom: '12px'}}>
+    Isla Vista Tenant Protection
+  </h1>
+
+  <p style={{fontSize: '20px', color: 'var(--ifm-color-emphasis-700)'}}>
+    Student Housing Conditions, Tenant Rights, and Landlord Accountability
+  </p>
+
+  <div style={{width: '64px', height: '3px', backgroundColor: '#548DA3', margin: '24px auto'}} />
+
+  <p style={{fontSize: '16px', marginBottom: '8px'}}>
+    Brian Gonzalez · Joshua Lee · Michael Vassilev · Yue Sun
+  </p>
+
+  <p style={{fontSize: '14px', color: 'var(--ifm-color-emphasis-700)'}}>
+    University of California, Santa Barbara
+  </p>
+
+  <a href="https://docs.google.com/document/d/154a-pPZK7u9RxOpr1YuMUERAtRT97Mhryr_7ZzpbEYU/edit?usp=sharing"
+    style={{display: 'inline-block', padding: '10px 22px', border: '1px solid #548DA3', borderRadius: '6px', color: '#548DA3', textDecoration: 'none', marginTop: '12px'}}>
+    View Original White Paper
+  </a>
+
+</div>
+
+
 
 ## The Problem
 
-It is not uncommon to hear about instances of unsafe and subpar housing conditions in Isla Vista. Numerous cases of mold, unsafe property structures, electrical issues, and other housing concerns have been identified and reported across the community. Beyond poor housing quality, a large issue highlighted by residents of the community is the rapid increase in rental prices in recent years. These stories have been shared through word of mouth and on social media platforms, like Reddit, where users have expressed their dissatisfaction with their living conditions. These posts often generate responses from other users who share similar concerns and experiences.
+It is not uncommon to hear about instances of unsafe and substandard housing conditions in Isla Vista. Numerous cases of mold, unsafe property structures, electrical issues, and other housing concerns have been identified and reported across the community. Beyond poor housing quality, a large issue highlighted by residents of the community is the rapid increase in rental prices in recent years.
 
-Efforts have already been made to try to address these reports of substandard conditions, including a year-long rental inspection program that concluded this year. However, the program faced challenges when numerous Isla Vista residents chose to deny inspectors access to their rental units. The high rate of inspection refusals raises many questions and concerns regarding whether current efforts are sufficient to identify poor living conditions and hold property managers and landlords accountable.
+<div align="center">
+  <img src="../static/img/roof.jpg" alt="Damaged ceiling in Isla Vista" width="280" />
+  <p>
+    <em>Damaged ceiling at a rental property on Del Playa Drive in Isla Vista.</em>
+    <br />
+    <sub>Source: Daily Nexus (2025).</sub>
+  </p>
+</div>
 
-![Damaged ceiling in Isla Vista](/img/roof.jpg)
+To better understand these concerns, our group conducted a survey examining students’ housing conditions, satisfaction with landlords or property managers, maintenance experiences, and awareness of tenant rights resources. Our analysis included 38 UCSB students, of whom 20 lived in Isla Vista and 18 lived in surrounding areas or university dorms. Most respondents lived in privately rented apartments or houses.
 
-**Figure 1.** Damaged ceiling at a rental property
-on Del Playa Drive in Isla Vista.
+In addition to analyzing our survey results, this white paper examines existing tenant protection policies and housing programs in Isla Vista and other university communities to develop practical recommendations for improving housing conditions and strengthening tenant protections.
 
-*Source: Daily Nexus (2025).*
+### Poor Housing Conditions
 
-## About our Study
+These concerns are reflected in our survey of 38 UCSB students. Among the respondents, **81.6%** reported experiencing at least one housing problem sometimes or more frequently, and half reported experiencing three or more different housing problems. As shown in Figure 1, pest infestation was the most commonly reported issue (47.4%), followed by structural damage (39.5%) and mold or mildew (34.2%).
 
-To better understand the housing issues faced by college students in Isla Vista and surrounding areas, our group designed a survey, which aims to collect information from students attending UCSB and SBCC, particularly those who are currently living in Isla Vista, Goleta, and Santa Barbara.
+Several housing problems were particularly common among respondents living in Isla Vista. As shown in Figure 2, **55.0%** of Isla Vista respondents experienced mold or mildew at least sometimes, compared to only **11.1%** of respondents living in surrounding areas. Similar differences were observed in structural damage and electrical problems. These findings highlight the importance of addressing housing quality and maintenance concerns in Isla Vista.
 
-Our survey asks participants about their current living arrangements, satisfaction with landlords or property managers, and housing conditions, including maintenance issues such as mold, plumbing, and electrical problems. It also includes questions about maintenance response times, rent increases, and students’ awareness of tenant rights and available resources.
+<table>
+  <tr>
+    <td width="50%">
+      <img src="../static/img/Figure_1-WP.png" alt="Figure 1. Frequency of Reported Housing Issues" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="../static/img/Figure_2-WP.png" alt="Figure 2. Selected Housing Issues by Location" width="100%" />
+    </td>
+  </tr>
+</table>
 
-This white paper dives into existing case studies happening locally and at other schools, and evaluates what went right and wrong, in order to analyze results and propose solutions to directly improve the Isla Vista living situation. Beyond evaluating case studies, current policies regarding tenant rights and protections have been analyzed locally.
+### Maintenance and Landlord Accountability
 
-## The impact of Housing Conditions on Students
+Housing quality is also closely related to students’ experiences with landlords and property managers. Although most surveyed students reported being satisfied with their housing management, all six dissatisfied respondents lived in Isla Vista and experienced at least three different housing problems.
 
-Housing problems in Isla Vista and surrounding areas, including Goleta and Santa Barbara, are not only about high rent prices or poorly maintained buildings. For college students, their homes are also places where they study, rest, and spend much of their daily lives. Poor housing conditions may therefore affect more than their comfort.
+Efforts have already been made to address substandard housing conditions, including the year-long Isla Vista Rental Housing Inspection Pilot Program. However, the program faced challenges when numerous residents declined inspections of their rental units. These challenges raise concerns about whether existing measures are sufficient to identify unsafe housing conditions and hold landlords accountable.
 
-One important concern is the physical health of students, especially when they live in buildings with moisture or mold problems, which has been reported in our survey. According to the World Health Organization, indoor dampness and mold are associated with an increased prevalence of “respiratory symptoms, allergies and asthma as well as perturbation of the immunological system” [1](#ref-1). Similarly, the California Department of Public Health identifies the presence of visible water damage, damp materials, visible mold, or mold odor in buildings as indicators of increased respiratory health risks [2](#ref-2). These findings show why problems such as water leaks and mold should be taken seriously rather than treated as minor maintenance issues.
+### Limited Awareness of Tenant Resources
 
-Beyond physical health, poor housing conditions may also affect the mental well beings of students. In a systematic literature review of 36 studies, Franzoi and her colleagues, from the Department of Psychology of University of Turin, found that student housing conditions were related to several aspects of students’ well-being, including sleep quality, anxiety, and depression [3](#ref-3). Similarly, Gatto and her colleagues from the University of Melbourne reviewed 19 studies and found “positive associations between residen-tial dampness/mold exposure and poor mental health” [4](#ref-4). They also observed associations with “depression, stress, and anxiety” among adults [4](#ref-4). Although these findings do not prove that poor housing conditions directly cause mental health problems, they still suggest that housing quality is an important part of overall well-being. And this is particularly relevant for college students who must balance their academic responsibilities with problems in their living environments.
+Another concern identified in our survey was students’ limited awareness of available tenant rights resources. Among the 35 respondents who answered this question, **60.0%** reported being unaware of such resources. This percentage was even higher among Isla Vista respondents, at **65.0%**.
 
-In fact, in addition to physical and mental health, housing difficulties may also be connected to students’ academic performance. In a study of 1,416 university students, Kornbluh and her colleagues found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5](#ref-5). More specifically, students who experienced three or more instances of housing insecurity had an average GPA of 2.7, compared to 3.0 among students with stable housing [5](#ref-5). However, this study only focused on housing insecurity, including financial difficulties and unstable living arrangements, rather than specific maintenance issues such as mold or water damage. Therefore, these findings do not directly prove that poor housing quality leads to lower academic performance. Nevertheless, they highlight the importance of a safe and stable living environment for students’ academic success.
+Although existing policies provide protections for tenants, students who are unaware of available resources may face difficulties finding assistance when housing problems occur. Therefore, improving housing conditions in Isla Vista requires not only better maintenance and regulatory enforcement but also more accessible tenant education and support.
 
-All in all, these studies suggest that housing conditions should be considered more than just a financial concern for college students. Although these findings do not directly represent every student’s experience in Isla Vista, they still highlight the importance of providing safe and well-maintained housing.
+## The Impact of Housing Conditions on Students
+
+For college students, housing is more than a place to live. Poor housing conditions may affect their health, well-being, and academic success.
+
+### <img src="../static/img/icon-physical.png" width="30" alt="" /> Physical Health
+
+According to the World Health Organization, indoor dampness and mold are associated with an increased prevalence of “respiratory symptoms, allergies and asthma as well as perturbation of the immunological system” [1].
+
+Indoor dampness, mold, and visible water damage are associated with increased respiratory health risks [1, 2].
+
+*World Health Organization · California Department of Public Health*
+
+### <img src="../static/img/icon-mental.png" width="30" alt="" /> Mental Health
+
+<div style={{display: 'flex', gap: '16px', margin: '16px 0'}}>
+  <div style={{flex: 1, backgroundColor: '#F2F6F8', borderRadius: '8px', padding: '20px', textAlign: 'center'}}>
+    <div style={{fontSize: '36px', fontWeight: 'bold', color: '#548DA3'}}>36</div>
+    <div style={{fontWeight: '600', color: '#333333'}}>Studies Reviewed</div>
+    <div style={{fontSize: '14px', color: '#666666'}}>Franzoi et al. [3]</div>
+  </div>
+  <div style={{flex: 1, backgroundColor: '#F2F6F8', borderRadius: '8px', padding: '20px', textAlign: 'center'}}>
+    <div style={{fontSize: '36px', fontWeight: 'bold', color: '#548DA3'}}>19</div>
+    <div style={{fontWeight: '600', color: '#333333'}}>Studies Reviewed</div>
+    <div style={{fontSize: '14px', color: '#666666'}}>Gatto et al. [4]</div>
+  </div>
+</div>
+
+Research has identified associations between housing conditions, sleep quality, anxiety, and depression [3].
+
+Gatto et al. also found “positive associations between residential dampness/mold exposure and poor mental health,” including “depression, stress, and anxiety” [4].
+
+*These associations do not establish causation.*
+
+### <img src="../static/img/icon-academic.png" width="30" alt="" /> Academic Performance
+
+In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5].
+
+<div align="center">
+  <img src="../static/img/Figure_GPA-WP.png" alt="Average GPA by Housing Stability" width="500" />
+  <p>
+    <sub>Source: Kornbluh et al. [5].</sub>
+  </p>
+</div>
+
+*This study examined housing insecurity rather than specific maintenance issues.*
+
+Together, these findings highlight the importance of safe, stable, and well-maintained housing for college students.
+
+
+
 
 ## Our Survey Findings
 
