@@ -106,9 +106,9 @@ For college students, housing is more than a place to live. Poor housing conditi
   <img src={require('@site/static/img/icon-physical.png').default} width="30" alt="" /> Physical Health
 </h3>
 
-According to the World Health Organization, indoor dampness and mold are associated with an increased prevalence of “respiratory symptoms, allergies and asthma as well as perturbation of the immunological system” [1].
+According to the World Health Organization, indoor dampness and mold are associated with an increased prevalence of “respiratory symptoms, allergies and asthma as well as perturbation of the immunological system” [1](#ref-1).
 
-Indoor dampness, mold, and visible water damage are associated with increased respiratory health risks [1, 2].
+Indoor dampness, mold, and visible water damage are associated with increased respiratory health risks [1](#ref-1), [2](#ref-2).
 
 <div style={{
   display: 'grid',
@@ -190,9 +190,9 @@ Indoor dampness, mold, and visible water damage are associated with increased re
   </div>
 </div>
 
-Research has identified associations between housing conditions, sleep quality, anxiety, and depression [3].
+Research has identified associations between housing conditions, sleep quality, anxiety, and depression [3](#ref-3).
 
-Gatto et al. also found “positive associations between residential dampness/mold exposure and poor mental health,” including “depression, stress, and anxiety” [4].
+Gatto et al. also found “positive associations between residential dampness/mold exposure and poor mental health,” including “depression, stress, and anxiety” [4](#ref-4).
 
 <p style={{fontSize: '0.8em', color: 'var(--ifm-color-emphasis-700)', marginTop: '-8px', marginBottom: '24px'}}>
   <strong>Note:</strong> These associations do not establish causation.
@@ -202,7 +202,8 @@ Gatto et al. also found “positive associations between residential dampness/mo
   <img src={require('@site/static/img/icon-academic.png').default} width="30" alt="" /> Academic Performance
 </h3>
 
-In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5].
+In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5](#ref-5).
+
 <div style={{textAlign: 'center'}}>
   <StudyDetails
     study={5}
