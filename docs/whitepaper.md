@@ -482,92 +482,171 @@ While the 2025 program did point in the right direction in many ways when it cam
   
   This white paper highlights that taking these steps to a proposed change not only begins with us but can be supplemented through UCSB itself. Whether this be through implementation of educational resources to students tenant rights, and opportunities for students to unite and discuss grievances they collectively face as tenants of IV. But also as seen in our solution the university has the opportunity to get active in combating this mistreatment of their students implementing their own policies towards affordable housing.
 
+
 ## References
 
-### Reference 1 {#ref-1}
+<div style={{
+  display: 'grid',
+  gap: '16px',
+  fontSize: '0.9em',
+  lineHeight: '1.7',
+  marginTop: '24px',
+  marginBottom: '40px'
+}}>
 
-[1] World Health Organization, WHO Guidelines for Indoor Air Quality: Dampness and Mould. Copenhagen, Denmark: WHO Regional Office for Europe, 2009.
+  <div id="ref-1" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[1]</strong>
+    <div>
+      World Health Organization, <em>WHO Guidelines for Indoor Air Quality: Dampness and Mould.</em> Copenhagen, Denmark: WHO Regional Office for Europe, 2009.
+    </div>
+  </div>
 
-### Reference 2 {#ref-2}
+  <div id="ref-2" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[2]</strong>
+    <div>
+      California Department of Public Health, <em>Statement on Building Dampness, Mold, and Health.</em> Richmond, CA, USA: Environmental Health Laboratory Branch, Feb. 2016.
+    </div>
+  </div>
 
-[2] California Department of Public Health, Statement on Building Dampness, Mold, and Health. Richmond, CA, USA: Environmental Health Laboratory Branch, Feb. 2016.
+  <div id="ref-3" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[3]</strong>
+    <div>
+      I. G. Franzoi, G. Carnevale, M. D. Sauta, and A. Granieri, “Housing conditions and psychological distress among higher education students: A systematic literature review,” <em>Journal of Further and Higher Education</em>, 2023, <a href="https://doi.org/10.1080/0309877X.2022.2102416">DOI</a>.
+    </div>
+  </div>
 
-### Reference 3 {#ref-3}
+  <div id="ref-4" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[4]</strong>
+    <div>
+      M. R. Gatto, A. Mansour, A. Li, and R. Bentley, “A state-of-the-science review of the effect of damp- and mold-affected housing on mental health,” <em>Environmental Health Perspectives</em>, vol. 132, no. 8, Art. no. 086001, 2024, <a href="https://doi.org/10.1289/EHP14341">DOI</a>.
+    </div>
+  </div>
 
-[3] I. G. Franzoi, G. Carnevale, M. D. Sauta, and A. Granieri, “Housing conditions and psychological distress among higher education students: A systematic literature review,” Journal of Further and Higher Education, 2023, [DOI](https://doi.org/10.1080/0309877X.2022.2102416).
+  <div id="ref-5" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[5]</strong>
+    <div>
+      M. Kornbluh, J. Wilking, S. Roll, and R. Donatello, “Exploring housing insecurity in relation to student success,” <em>Journal of American College Health</em>, <a href="https://doi.org/10.1080/07448481.2022.2068016">DOI</a>.
+    </div>
+  </div>
 
-### Reference 4 {#ref-4}
+  <div id="ref-6" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[6]</strong>
+    <div>
+      L. Rager, “County board of supervisors unanimously approve I.V. Rental Housing Inspection Pilot Program,” <em>The Daily Nexus</em>, May 14, 2025. [Online]. Available: <a href="https://dailynexus.com/2025-05-14/county-board-of-supervisors-unanimously-approve-i-v-rental-housing-inspection-pilot-program/">Source</a>.
+    </div>
+  </div>
 
-[4] M. R. Gatto, A. Mansour, A. Li, and R. Bentley, “A state-of-the-science review of the effect of damp- and mold-affected housing on mental health,” Environmental Health Perspectives, vol. 132, no. 8, Art. no. 086001, 2024, [DOI](https://doi.org/10.1289/EHP14341).
+  <div id="ref-7" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[7]</strong>
+    <div>
+      C. McDermott, “Rental Inspection Comes to Isla Vista,” <em>Santa Barbara Independent</em>, May 7, 2025. [Online]. Available: <a href="https://www.independent.com/2025/05/07/rental-inspection-comes-to-isla-vista/">Source</a>.
+    </div>
+  </div>
 
-### Reference 5 {#ref-5}
+  <div id="ref-8" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[8]</strong>
+    <div>
+      C. McDermott, “Isla Vista Housing Inspection Plan Moves Forward,” <em>Santa Barbara Independent</em>, Jan. 17, 2025. [Online]. Available: <a href="https://www.independent.com/2025/01/17/isla-vista-housing-inspection-plan-moves-forward/">Source</a>.
+    </div>
+  </div>
 
-[5] M. Kornbluh, J. Wilking, S. Roll, and R. Donatello, “Exploring housing insecurity in relation to student success,” Journal of American College Health, [DOI](https://doi.org/10.1080/07448481.2022.2068016).
+  <div id="ref-9" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[9]</strong>
+    <div>
+      Santa Barbara County Board of Supervisors, “Isla Vista Rental Housing Inspection Pilot Program,” Attachment: B-1: Ordinance Amendment, Case No. 25ORD-00005, May 6, 2025. [Online]. Available: <a href="https://santabarbara.legistar.com/View.ashx?GUID=06E6C45F-6393-4EE7-86F9-4C6086CCB936&ID=14129764&M=F">Source</a>.
+    </div>
+  </div>
 
-### Reference 6 {#ref-6}
+  <div id="ref-10" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[10]</strong>
+    <div>
+      Santa Barbara County Planning and Development Department, “Isla Vista Rental Housing Inspection Pilot Program Update,” Santa Barbara County, CA, Dec. 9, 2025. [Online]. Available: <a href="https://santabarbara.legistar.com/View.ashx?GUID=215483F6-71C6-48A4-B831-6F8B0686196C&ID=15005740&M=F">Source</a>.
+    </div>
+  </div>
 
-[6] L. Rager,” County board of supervisors unanimously approve I.V. Rental Housing Inspection Pilot Program,” The Daily Nexus, May 14, 2025. [Online]. Available: [Source](https://dailynexus.com/2025-05-14/county-board-of-supervisors-unanimously-approve-i-v-rental-housing-inspection-pilot-program/)
+  <div id="ref-11" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[11]</strong>
+    <div>
+      R. Caraway, “County Issues Correction Notices for Isla Vista Rental Inspection Program,” <em>Noozhawk</em>, Dec. 24, 2025. [Online]. Available: <a href="https://www.noozhawk.com/county-issues-correction-notices-for-isla-vista-rental-inspection-program/">Source</a>.
+    </div>
+  </div>
 
-### Reference 7 {#ref-7}
+  <div id="ref-12" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[12]</strong>
+    <div>
+      County of Santa Barbara, “Isla Vista Rental Housing Inspection Pilot Program,” <em>Santa Barbara County Municipal Code</em>, ch. 10, art. XVIII. <a href="https://gocodebook.com/library/us/ca/santa-barbara-county/chapter-10-building-regulations-1/article-xviii-isla-vista-rental-housing-inspection-pilot-program">Source</a>.
+    </div>
+  </div>
 
-[7] C. McDermott, “Rental Inspection Comes to Isla Vista,” Santa Barbara Independent, May 7, 2025. [Online]. Available: [Source](https://www.independent.com/2025/05/07/rental-inspection-comes-to-isla-vista/)
+  <div id="ref-13" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[13]</strong>
+    <div>
+      County of Santa Barbara, “Update on the Isla Vista Rental Housing Inspection Pilot Program,” Santa Barbara County Board of Supervisors, Dec. 9, 2025. <a href="https://santabarbara.legistar.com/LegislationDetail.aspx?ID=7772286&GUID=73E4F390-A5D9-42F1-BC16-5E45DEC9B3A5">Source</a>.
+    </div>
+  </div>
 
-### Reference 8 {#ref-8}
+  <div id="ref-14" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[14]</strong>
+    <div>
+      California State Legislature, “California Civil Code § 1941.1 — Habitability Requirements,” <em>California Civil Code</em>. <a href="https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1941-1/">Source</a>.
+    </div>
+  </div>
 
-[8] C. McDermott, “Isla Vista Housing Inspection Plan Moves Forward,” Santa Barbara Independent, Jan. 17, 2025. [Online]. Available: [Source](https://www.independent.com/2025/01/17/isla-vista-housing-inspection-plan-moves-forward/)
+  <div id="ref-15" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[15]</strong>
+    <div>
+      California State Legislature, “California Civil Code § 1942.5 — Retaliation Against Tenants,” <em>California Civil Code</em>. <a href="https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1942-5/">Source</a>.
+    </div>
+  </div>
 
-### Reference 9 {#ref-9}
+  <div id="ref-16" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[16]</strong>
+    <div>
+      California State Legislature, “California Civil Code § 1950.5 — Security Deposits,” <em>California Civil Code</em>. <a href="https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1950-5/">Source</a>.
+    </div>
+  </div>
 
-[9] Santa Barbara County Board of Supervisors, “Isla Vista Rental Housing Inspection Pilot Program,” Attachment: B-1: Ordinance Amendment, Case No. 25ORD-00005, May 6, 2025. [Online]. Available: [Source](https://santabarbara.legistar.com/View.ashx?GUID=06E6C45F-6393-4EE7-86F9-4C6086CCB936&ID=14129764&M=F)
+  <div id="ref-17" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[17]</strong>
+    <div>
+      California Department of Justice, “Landlord-Tenant Issues,” Office of the Attorney General, State of California. <a href="https://oag.ca.gov/tenants">Source</a>.
+    </div>
+  </div>
 
-### Reference 10 {#ref-10}
+  <div id="ref-18" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[18]</strong>
+    <div>
+      Isla Vista Community Services District, “Know Your Rights: Tenants,” Isla Vista Community Services District. <a href="https://islavistacsd.ca.gov/know-your-rights-tenants">Source</a>.
+    </div>
+  </div>
 
-[10] Santa Barbara County Planning and Development Department, “Isla Vista Rental Housing Inspection Pilot Program Update,” Santa Barbara County, CA. Dec 9, 2025. [Online]. Available: [Source](https://santabarbara.legistar.com/View.ashx?GUID=215483F6-71C6-48A4-B831-6F8B0686196C&ID=15005740&M=F)
+  <div id="ref-19" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[19]</strong>
+    <div>
+      S. Orbanek, “Temple Launches Best Nest Program,” <em>Temple Now</em>, Nov. 4, 2022. [Online]. Available: <a href="https://now.temple.edu/news/2022-11-04/temple-launches-best-nest-program">Source</a>.
+    </div>
+  </div>
 
-### Reference 11 {#ref-11}
+  <div id="ref-20" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[20]</strong>
+    <div>
+      K. DuBoff, “Temple’s Best Nest Program is Helping Students Navigate Off-Campus Housing Options,” <em>Temple Now</em>, Feb. 10, 2026. [Online]. Available: <a href="https://now.temple.edu/news/2026-02-10/temples-best-nest-program-helping-students-navigate-campus-housing-options">Source</a>.
+    </div>
+  </div>
 
-[11] R. Caraway, “County Issues Correction Notices in Isla Vista for Isla Vista Rental Inspection Program,” Noozhawk, Dec. 24, 2025. [Online]. Available: [Source](https://www.noozhawk.com/county-issues-correction-notices-for-isla-vista-rental-inspection-program/)
+  <div id="ref-21" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[21]</strong>
+    <div>
+      City of Davis, CA, “Rental Resources Program,” City of Davis, CA, 2026. <a href="https://www.cityofdavis.org/city-hall/social-services-and-housing/rental-resources-program">Source</a>.
+    </div>
+  </div>
 
-### Reference 12 {#ref-12}
+  <div id="ref-22" style={{display: 'grid', gridTemplateColumns: '36px minmax(0, 1fr)', scrollMarginTop: '90px'}}>
+    <strong style={{color: '#548DA3'}}>[22]</strong>
+    <div>
+      City of Berkeley, “Rental Housing Safety Program (RHSP),” City of Berkeley. <a href="https://berkeleyca.gov/doing-business/operating-berkeley/landlords/rental-housing-safety-program-rhsp">Source</a>.
+    </div>
+  </div>
 
-[12] County of Santa Barbara, “Isla Vista Rental Housing Inspection Pilot Program,” Santa Barbara County Municipal Code, ch. 10, art. XVIII. [Source](https://gocodebook.com/library/us/ca/santa-barbara-county/chapter-10-building-regulations-1/article-xviii-isla-vista-rental-housing-inspection-pilot-program)
+</div>
 
-### Reference 13 {#ref-13}
-
-[13] County of Santa Barbara, “Update on the Isla Vista Rental Housing Inspection Pilot Program,” Santa Barbara County Board of Supervisors, Dec. 9, 2025. [Source](https://santabarbara.legistar.com/LegislationDetail.aspx?ID=7772286&GUID=73E4F390-A5D9-42F1-BC16-5E45DEC9B3A5)
-
-### Reference 14 {#ref-14}
-
-[14] California State Legislature, “California Civil Code § 1941.1 — Habitability Requirements,” California Civil Code. [Source](https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1941-1/)
-
-### Reference 15 {#ref-15}
-
-[15] California State Legislature, “California Civil Code § 1942.5 — Retaliation Against Tenants,” California Civil Code. [Source](https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1942-5/)
-
-### Reference 16 {#ref-16}
-
-[16] California State Legislature, “California Civil Code § 1950.5 — Security Deposits,” California Civil Code. [Source](https://law.justia.com/codes/california/code-civ/division-3/part-4/title-5/chapter-2/section-1950-5/)
-
-### Reference 17 {#ref-17}
-
-[17] California Department of Justice, “Landlord-Tenant Issues,” Office of the Attorney General, State of California. [Source](https://oag.ca.gov/tenants)
-
-### Reference 18 {#ref-18}
-
-[18] Isla Vista Community Services District, “Know Your Rights: Tenants,” Isla Vista Community Services District. [Source](https://islavistacsd.ca.gov/know-your-rights-tenants)
-
-### Reference 19 {#ref-19}
-
-[19] S. Orbanek, “Temple Launches Best Nest Program,” Temple Now, Nov. 4, 2022 [Online]. Available: [Source](https://now.temple.edu/news/2022-11-04/temple-launches-best-nest-program)
-
-### Reference 20 {#ref-20}
-
-[20] K. DuBoff, “Temple’s Best Nest Program is Helping Students Navigate Off-Campus Housing Options,” Temple Now, Feb. 10, 2026. [Online]. Available: [Source](https://now.temple.edu/news/2026-02-10/temples-best-nest-program-helping-students-navigate-campus-housing-options)
-
-### Reference 21 {#ref-21}
-
-[21] City of Davis, CA, “Rental Resources Program,” City of Davis, CA, 2026. [Source](https://www.cityofdavis.org/city-hall/social-services-and-housing/rental-resources-program)
-
-### Reference 22 {#ref-22}
-
-[22] City of Berkeley, “Rental Housing Safety Program (RHSP),” City of Berkeley. [Source](https://berkeleyca.gov/doing-business/operating-berkeley/landlords/rental-housing-safety-program-rhsp)
