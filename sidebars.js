@@ -44,7 +44,6 @@ const sidebars = {
       section('Limited Awareness of Tenant Resources', 'limited-awareness-of-tenant-resources'),
     ]),
 
-    section('About Our Study', 'about-our-study'),
 
     // IMPACT ON STUDENTS
     group('The Impact of Housing Conditions on Students', [
