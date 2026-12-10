@@ -405,7 +405,7 @@ No information could be found regarding final statistics of the one-year program
 According to Laura Capps, many tenants declined inspection due to legal agreements with landlords and general misinformation regarding the program itself (including circulating rumors from landlords that inspections were intended to check immigration status). In the same article, Capps mentioned that many students also denied it out of fear of eviction or losing their security deposits if they reported an issue [11](#ref-11).
 
 <div align="center">
-  <img src={require('@site/static/img/iv2.webp').default} alt="Damaged exterior ceiling of an Isla Vista rental property" width="280" />
+  <img src={require('@site/static/img/iv2.webp').default} alt="Damaged exterior ceiling of an Isla Vista rental property" width="350" />
   <p>
     <em>Damaged exterior ceiling of an Isla Vista rental property.</em>
     <br />
