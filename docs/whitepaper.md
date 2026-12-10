@@ -102,7 +102,9 @@ For college students, housing is more than a place to live. Poor housing conditi
   Hover over or select “Study details” to explore the research methods and key findings of each source.
 </p>
 
-### <img src={require('@site/static/img/icon-physical.png').default} width="30" alt="" /> Physical Health
+<h3 id="physical-health" style={{scrollMarginTop: '90px'}}>
+  <img src={require('@site/static/img/icon-physical.png').default} width="30" alt="" /> Physical Health
+</h3>
 
 According to the World Health Organization, indoor dampness and mold are associated with an increased prevalence of “respiratory symptoms, allergies and asthma as well as perturbation of the immunological system” [1].
 
@@ -151,7 +153,9 @@ Indoor dampness, mold, and visible water damage are associated with increased re
   </div>
 </div>
 
-### <img src={require('@site/static/img/icon-mental.png').default} width="30" alt="" /> Mental Health
+<h3 id="mental-health" style={{scrollMarginTop: '90px'}}>
+  <img src={require('@site/static/img/icon-mental.png').default} width="30" alt="" /> Mental Health
+</h3>
 
 <div style={{
   display: 'flex',
@@ -194,7 +198,9 @@ Gatto et al. also found “positive associations between residential dampness/mo
   <strong>Note:</strong> These associations do not establish causation.
 </p>
 
-### <img src={require('@site/static/img/icon-academic.png').default} width="30" alt="" /> Academic Performance
+<h3 id="academic-performance" style={{scrollMarginTop: '90px'}}>
+  <img src={require('@site/static/img/icon-academic.png').default} width="30" alt="" /> Academic Performance
+</h3>
 
 In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5].
 <div style={{textAlign: 'center'}}>
