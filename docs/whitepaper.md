@@ -356,17 +356,13 @@ Properties that meet the criteria can be found on Temple University’s off-camp
 
 By 2025, Temple University had certified roughly 6,000 beds [20](#ref-20). Although this data demonstrates the reach of the program, the certification system relies heavily on landlord documentation rather than physical inspection, providing a barrier to true certification verification.
 
-<div>
-  <p align="center">
-    <img src="/img/avery-philly.jpg" alt="Avery Philly" width="70%" />
-  </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pr1me-Mic07/TuesdayFunday/main/static/img/avery-philly.jpg" alt="Avery Philly" width="70%" />
+</p>
 
-  <p>
-    <em>Avery Philly Apartments: A Diamond-certified property under Temple University’s Best Nest Program. Located near Temple University’s main campus, Avery Philly offers renovated, fully furnished apartments, controlled building access, 24-hour courtesy officers, and professional maintenance services.</em>
-    <br />
-    <sub>Source: Avery Philly (2025).</sub>
-  </p>
-</div>
+*Avery Philly Apartments: A Diamond-certified property under Temple University’s Best Nest Program. Located near Temple University’s main campus, Avery Philly offers renovated, fully furnished apartments, controlled building access, 24-hour courtesy officers, and professional maintenance services.*
+
+<sub>Source: Avery Philly (2025).</sub>
 
 ### Learning From Temple University
 
