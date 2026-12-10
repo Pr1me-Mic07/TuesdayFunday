@@ -187,3 +187,20 @@
 }
   
 
+/* Main dropdown headings */
+.whitepaper-dropdown > .menu__list-item-collapsible > .menu__link {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Smaller dropdown subheadings */
+.whitepaper-dropdown > .menu__list > .menu__list-item > .menu__link {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Dropdown indentation */
+.whitepaper-dropdown > .menu__list {
+  padding-left: 14px;
+}
