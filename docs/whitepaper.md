@@ -330,6 +330,10 @@ No information could be found regarding final statistics of the one-year program
 
 According to Laura Capps, many tenants declined inspection due to legal agreements with landlords and general misinformation regarding the program itself (including circulating rumors from landlords that inspections were intended to check immigration status). In the same article, Capps mentioned that many students also denied it out of fear of eviction or losing their security deposits if they reported an issue [11](#ref-11).
 
+![Damaged exterior ceiling of an Isla Vista rental property](/img/iv2.webp)
+
+*Photo credit: County of Santa Barbara, via the Santa Barbara Independent (2025).*
+
 ### Tenant Protection Policy
 
 The findings from Isla Vista’s rental housing inspection Pilot Program raised concerns about whether existing tenant protection policies are being enforced. Although Santa Barbara created these programs to effectively show unsafe living conditions, the amount of inspection refusals and properties requiring corrective actions reveals that regulatory protections alone may not suffice for proper living conditions. Therefore, to understand these challenges, it is important to examine existing California and Santa Barbara policies about landlord responsibilities, tenant’s rights, and reliable housing inspections.
