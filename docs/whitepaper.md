@@ -38,6 +38,7 @@ description: "A white paper on student housing conditions, tenant protections, a
 </div>
 
 import TOCInline from '@theme/TOCInline';
+import StudyDetails from '@site/src/components/StudyDetails';
 
 
 
@@ -92,6 +93,14 @@ Although existing policies provide protections for tenants, students who are una
 ## The Impact of Housing Conditions on Students
 
 For college students, housing is more than a place to live. Poor housing conditions may affect their health, well-being, and academic success.
+<p style={{
+  fontSize: '12px',
+  color: 'var(--ifm-color-emphasis-700)',
+  marginTop: '-8px',
+  marginBottom: '24px'
+}}>
+  Hover over or select “Study details” to explore the research methods and key findings of each source.
+</p>
 
 ### <img src={require('@site/static/img/icon-physical.png').default} width="30" alt="" /> Physical Health
 
@@ -99,22 +108,81 @@ According to the World Health Organization, indoor dampness and mold are associa
 
 Indoor dampness, mold, and visible water damage are associated with increased respiratory health risks [1, 2].
 
-<p style={{fontSize: '0.8em', color: '#777777', marginTop: '-12px', marginBottom: '24px'}}>
-  <strong>Sources:</strong> World Health Organization · California Department of Public Health
-</p>
+<div style={{
+  display: 'grid',
+  gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))',
+  gap: '16px',
+  margin: '16px 0 28px'
+}}>
+  <div style={{
+    border: '1px solid var(--ifm-color-emphasis-200)',
+    borderRadius: '8px',
+    padding: '16px',
+    textAlign: 'center'
+  }}>
+    <div style={{fontWeight: '600'}}>
+      World Health Organization [1]
+    </div>
+    <div style={{
+      fontSize: '13px',
+      color: 'var(--ifm-color-emphasis-700)'
+    }}>
+      2009 · Scientific Evidence Review
+    </div>
+    <StudyDetails study={1} />
+  </div>
+
+  <div style={{
+    border: '1px solid var(--ifm-color-emphasis-200)',
+    borderRadius: '8px',
+    padding: '16px',
+    textAlign: 'center'
+  }}>
+    <div style={{fontWeight: '600'}}>
+      California Department of Public Health [2]
+    </div>
+    <div style={{
+      fontSize: '13px',
+      color: 'var(--ifm-color-emphasis-700)'
+    }}>
+      2016 · Public Health Statement
+    </div>
+    <StudyDetails study={2} />
+  </div>
+</div>
 
 ### <img src={require('@site/static/img/icon-mental.png').default} width="30" alt="" /> Mental Health
 
-<div style={{display: 'flex', gap: '16px', margin: '16px 0'}}>
-  <div style={{flex: 1, backgroundColor: '#F2F6F8', borderRadius: '8px', padding: '20px', textAlign: 'center'}}>
+<div style={{
+  display: 'flex',
+  flexWrap: 'wrap',
+  gap: '16px',
+  margin: '16px 0'
+}}>
+  <div style={{
+    flex: '1 1 220px',
+    backgroundColor: '#F2F6F8',
+    borderRadius: '8px',
+    padding: '20px',
+    textAlign: 'center'
+  }}>
     <div style={{fontSize: '36px', fontWeight: 'bold', color: '#548DA3'}}>36</div>
     <div style={{fontWeight: '600', color: '#333333'}}>Studies Reviewed</div>
     <div style={{fontSize: '14px', color: '#666666'}}>Franzoi et al. [3]</div>
+    <StudyDetails study={3} />
   </div>
-  <div style={{flex: 1, backgroundColor: '#F2F6F8', borderRadius: '8px', padding: '20px', textAlign: 'center'}}>
+
+  <div style={{
+    flex: '1 1 220px',
+    backgroundColor: '#F2F6F8',
+    borderRadius: '8px',
+    padding: '20px',
+    textAlign: 'center'
+  }}>
     <div style={{fontSize: '36px', fontWeight: 'bold', color: '#548DA3'}}>19</div>
     <div style={{fontWeight: '600', color: '#333333'}}>Studies Reviewed</div>
     <div style={{fontSize: '14px', color: '#666666'}}>Gatto et al. [4]</div>
+    <StudyDetails study={4} />
   </div>
 </div>
 
@@ -129,6 +197,12 @@ Gatto et al. also found “positive associations between residential dampness/mo
 ### <img src={require('@site/static/img/icon-academic.png').default} width="30" alt="" /> Academic Performance
 
 In a study of **1,416 university students**, Kornbluh et al. found that “Students who experienced housing insecurity and homelessness were more likely to have a lower GPA” [5].
+<div style={{textAlign: 'center'}}>
+  <StudyDetails
+    study={5}
+    label="Kornbluh et al. — Study details"
+  />
+</div>
 
 <div style={{maxWidth: '650px', margin: '24px auto', padding: '24px', border: '1px solid var(--ifm-color-emphasis-200)', borderRadius: '8px'}}>
 
