@@ -39,10 +39,7 @@ description: "A white paper on student housing conditions, tenant protections, a
 
 import TOCInline from '@theme/TOCInline';
 
-<details>
-  <summary>Table of Contents</summary>
-  <TOCInline toc={toc} minHeadingLevel={2} maxHeadingLevel={4} />
-</details>
+
 
 ## The Problem
 
